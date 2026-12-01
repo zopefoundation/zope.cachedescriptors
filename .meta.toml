@@ -2,7 +2,7 @@
 # https://github.com/zopefoundation/meta/tree/master/src/zope/meta/pure-python
 [meta]
 template = "pure-python"
-commit-id = "f63da99d"
+commit-id = "eceed68f"
 
 [python]
 with-windows = false
@@ -14,7 +14,6 @@ with-docs = false
 with-free-threaded-python = false
 
 [tox]
-use-flake8 = true
 testenv-deps = [
     "zope.testrunner",
     ]
@@ -26,3 +25,6 @@ fail-under = 100
 additional-rules = [
     "recursive-include src *.rst",
     ]
+
+[pypi]
+trusted-publishing = true
