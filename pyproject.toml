@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.cachedescriptors"
-version = "6.1"
+version = "6.2.dev0"
 description = "Method and property caching decorators"
 license = "ZPL-2.1"
 classifiers = [
